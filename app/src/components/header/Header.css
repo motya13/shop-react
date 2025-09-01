@@ -1,0 +1,14 @@
+.header-container {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    height: 64px;
+    padding: 10px;
+    top: 0;
+    z-index: 20;
+}
+
+.header-container img {
+    height: 45px;
+}
+

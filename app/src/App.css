@@ -1,0 +1,121 @@
+* {
+  font-family: 'Cera Pro', 'Trebuchet MS', Arial;
+}
+
+body {
+    background-color: #f5f5f7;
+    margin: 0;
+    font-family: 'Cera Pro', 'Trebuchet MS', Arial;
+    height: 100%;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    min-width: 320px;
+    font-size: 14px;
+    line-height: 20px;
+    color: #28282c;
+}
+
+body * {
+  outline: 0;
+  outline-style: dashed;
+  outline-color: transparent;
+}
+
+.Product-list img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.Product-list {
+  margin-bottom: 20px;
+  gap: 20px;
+  padding: auto;
+  margin: auto;
+}
+
+.prd-container {
+  width: 1480px;
+}
+
+header {
+    justify-content: space-between;
+}
+
+header a {
+  text-decoration: none;
+  color: aliceblue;
+}
+
+.header-menu a {
+  color: aliceblue;
+}
+
+.header-ad {
+  background: #313136;
+  display: flex;
+  align-items: center;
+  height: 41px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 0 0 20px 20px;
+  position: relative;
+  z-index: 19;
+}
+
+.ad-link  {
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  padding-left: 20px;
+}
+
+.header-cube {
+  content: "";
+  display: block;
+  height: 21px;
+  width: 20px;
+  position: absolute;
+  top: -20px;
+  left: 0;
+  background: #313136;
+  z-index: 1;
+}
+
+.to-prf {
+  padding-right: 10px;
+}
+
+.header-banner {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.header-banner img {
+  border-radius: 10px;
+}
+
+.ad-for-hide-mobile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 32px;
+  font-weight: 700;
+}
+
+.main-container {
+  width: 1480px;
+  max-width: 100%;
+  margin: 0 auto;
+}

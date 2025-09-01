@@ -1,0 +1,139 @@
+.like-container {
+    padding: 30px;
+    width: 100vw;
+    max-width: 100%;
+    margin: 0;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.like-row {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    gap: 16px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.like-quantity-price-block {
+    display: flex;
+    align-items: center;
+}
+
+.like-heading {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.like-img img {
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.like-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.like-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2e2e2e;
+    margin-bottom: 0px;
+}
+
+.like-seller {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
+
+.like-quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 23px;
+}
+
+.like-quantity button {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.like-quantity span {
+    min-width: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.like-price-block {
+    display: flex;
+    text-align: right;
+    min-width: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.like-old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 14px;
+}
+
+.like-price {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+    color: #60d32f;
+}
+
+.like-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.like-continue {
+    background: #f3f3f3;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.like-summary {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.like-total {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.like-checkout {
+    background-color: #00a046;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
